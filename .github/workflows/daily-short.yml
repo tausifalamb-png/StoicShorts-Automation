@@ -11,8 +11,8 @@ on:
       - "README.md"
   workflow_dispatch:
   schedule:
-    # 13:30 UTC = 19:00 Asia/Kolkata
-    - cron: "30 13 * * *"
+    # 14:15 UTC = 19:45 Asia/Kolkata
+    - cron: "15 14 * * *"
 
 permissions:
   contents: write
